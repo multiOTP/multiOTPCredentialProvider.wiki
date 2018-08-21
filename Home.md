@@ -2,7 +2,7 @@ multiOTPCredentialProvider
 ==========================
 multiOTP Credential Provider for multiOTP is a free and open source implementation of a V2 Credential Provider for the multiOTP strong two-factor authentication solution (Apache License, Version 2.0)
 
-(c) 2016-2018 SysCo systemes de communication sa (enhancements since 2016 and simple installer with configuration options)
+(c) 2016-2018 SysCo systemes de communication sa (enhancements since 2016 and simple installer with configuration options)  
 (c) 2015-2016 ArcadeJust ("RDP only" enhancement)  
 (c) 2013-2015 Last Squirrel IT  
 
